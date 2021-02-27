@@ -21,4 +21,4 @@
 
 Документация:
 
-Структура репозитория
+[Структура репозитория](https://github.com/Dybashka/English-ABC/blob/main/Untitled%20Diagram.drawio)
