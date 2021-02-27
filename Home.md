@@ -5,13 +5,13 @@
 
 Команда проекта:
 
-[Балашова] (https://github.com/Dybashka/English-ABC/wiki/Балашова)
+[Балашова](https://github.com/Dybashka/English-ABC/wiki/Балашова)
 
-[Мошникова] ()
+[Мошникова](https://github.com/Dybashka/English-ABC/wiki/Мошникова)
 
-[Павлов] ()
+[Павлов](https://github.com/Dybashka/English-ABC/wiki/Павлов)
 
-[Неделько] ()
+[Неделько](https://github.com/Dybashka/English-ABC/wiki/Неделько)
 
 Документация:
 
