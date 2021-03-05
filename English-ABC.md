@@ -35,6 +35,6 @@
 
 [Неделько](https://github.com/Dybashka/English-ABC/wiki/Неделько)
 
-Документация:
+## Документация:
 
 [Структура репозитория](https://github.com/Dybashka/English-ABC/blob/main/Untitled%20Diagram.drawio)
