@@ -38,6 +38,9 @@
 # UseCase
 ![](https://github.com/Dybashka/English-ABC/blob/Julia/use_case.png)
 
+# Диаграмма классов
+![](https://github.com/Dybashka/English-ABC/blob/Vicky/Diagrams.classes.png)
+
 # Команда проекта:
 
 [Балашова](https://github.com/Dybashka/English-ABC/wiki/Балашова)
