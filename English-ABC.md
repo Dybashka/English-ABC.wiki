@@ -39,6 +39,9 @@
 ![](https://github.com/Dybashka/English-ABC/blob/Julia/use_case.png)
 
 # Диаграмма классов
+![](https://github.com/Dybashka/English-ABC/blob/Dasha/диаграмма%20классов.png)
+
+#Диаграмма интерфейсов
 ![](https://github.com/Dybashka/English-ABC/blob/Vicky/Diagrams%20classes_1.png)
 
 # Команда проекта:
