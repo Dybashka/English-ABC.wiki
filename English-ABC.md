@@ -41,7 +41,7 @@
 # Диаграмма классов
 ![](https://github.com/Dybashka/English-ABC/blob/Dasha/диаграмма%20классов.png)
 
-#Диаграмма интерфейсов
+# Диаграмма интерфейсов
 ![](https://github.com/Dybashka/English-ABC/blob/Vicky/Diagrams%20classes_1.png)
 
 # Команда проекта:
