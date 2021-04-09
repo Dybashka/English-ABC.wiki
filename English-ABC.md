@@ -44,6 +44,9 @@
 # Диаграмма интерфейсов
 ![](https://github.com/Dybashka/English-ABC/blob/Vicky/Diagrams%20classes_1.png)
 
+# ER диаграмма
+![](https://github.com/Dybashka/English-ABC/blob/Dasha/ER%20диаграмма.png)
+
 # Команда проекта:
 
 [Балашова](https://github.com/Dybashka/English-ABC/wiki/Балашова)
