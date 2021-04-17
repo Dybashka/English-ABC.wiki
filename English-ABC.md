@@ -70,3 +70,4 @@
 
 
 # Документация:
+* [Техническое задание](https://github.com/Dybashka/English-ABC/blob/Dasha/техническое%20задание.docx)
