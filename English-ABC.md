@@ -11,6 +11,16 @@
 # Структура репозитория.
 В репозитории для каждого разработчика есть своя ветка, название её соответствует имени разработчика. В ветви Release Branches располагаются элементы, которые необходимо проверить тестировщику. Тестирование проходить когда разработчики заливают коды для проверки в ветку Release Branches. И уже проверенные элементы отправляются в ветку Master.
 
+# Команда проекта:
+
+[Балашова](https://github.com/Dybashka/English-ABC/wiki/Балашова)
+
+[Мошникова](https://github.com/Dybashka/English-ABC/wiki/Мошникова)
+
+[Павлов](https://github.com/Dybashka/English-ABC/wiki/Павлов)
+
+[Неделько](https://github.com/Dybashka/English-ABC/wiki/Неделько)
+
 ![Структура репозитория](https://github.com/Dybashka/English-ABC/blob/Dasha/Untitled%20Diagram.png)
 
 # Разграничение прав.
@@ -56,18 +66,6 @@
 3.  Student - хранит данные об учениках, а именно их уникальные номера в БД и достижения.
 
 ![](https://github.com/Dybashka/English-ABC/blob/Dasha/ER%20диаграмма.png)
-
-# Команда проекта:
-
-[Балашова](https://github.com/Dybashka/English-ABC/wiki/Балашова)
-
-[Мошникова](https://github.com/Dybashka/English-ABC/wiki/Мошникова)
-
-[Павлов](https://github.com/Dybashka/English-ABC/wiki/Павлов)
-
-[Неделько](https://github.com/Dybashka/English-ABC/wiki/Неделько)
-
-
 
 # Документация:
 * [Техническое задание](https://github.com/Dybashka/English-ABC/blob/Dasha/техническое%20задание.docx)
