@@ -75,3 +75,4 @@
 
 # Документация:
 * [Техническое задание](https://github.com/Dybashka/English-ABC/blob/Dasha/техническое%20задание.docx)
+* [Документация разработчика](https://github.com/Dybashka/English-ABC/blob/Master/ABC_ITOG/ABC_doc/doc.zip)
