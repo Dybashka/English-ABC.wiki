@@ -71,7 +71,7 @@
 
 # Блок-схема алгоритмов
 ### Блок-схема алгоритмов для основной программы
-![](https://github.com/Dybashka/English-ABC/blob/Dasha/Блок-схема%20алгоритмов%20ABC.png)
+![](https://github.com/Dybashka/English-ABC/blob/Dasha/Блок-схема%20алгаритмов%20ABC.png)
 
 # Документация:
 * [Техническое задание](https://github.com/Dybashka/English-ABC/blob/Dasha/техническое%20задание.docx)
