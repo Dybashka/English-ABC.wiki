@@ -76,6 +76,9 @@
 ### Блок-схема алгоритмов для сервера
 ![](https://github.com/Dybashka/English-ABC/blob/Dasha/Блок-схема%20алгаритмов%20сервер.png)
 
+# Стратегия тестирования 
+https://docs.google.com/spreadsheets/d/12tRUSpMEC27GWK_S9ohUsoXTbNKTWjNdxiTg7Vt-veA/edit#gid=902874640
+
 # Документация:
 * [Техническое задание](https://github.com/Dybashka/English-ABC/blob/Dasha/техническое%20задание.docx)
 * [Документация разработчика](https://github.com/Dybashka/English-ABC/blob/Master/ABC_ITOG/ABC_doc/doc.zip)
