@@ -73,6 +73,9 @@
 ### Блок-схема алгоритмов для основной программы
 ![](https://github.com/Dybashka/English-ABC/blob/Dasha/Блок-схема%20алгаритмов%20ABC.png)
 
+### Блок-схема алгоритмов для сервера
+![](https://github.com/Dybashka/English-ABC/blob/Dasha/Блок-схема%20алгаритмов%20сервер.png)
+
 # Документация:
 * [Техническое задание](https://github.com/Dybashka/English-ABC/blob/Dasha/техническое%20задание.docx)
 * [Документация разработчика](https://github.com/Dybashka/English-ABC/blob/Master/ABC_ITOG/ABC_doc/doc.zip)
